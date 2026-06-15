@@ -12,7 +12,7 @@ Aplicaciones Web SPA con React** de la asignatura de Front End.
 
 ## 👤 Integrante
 
-- (Completar con tu nombre)
+- (Orlando Antonio Iribarren Villarroel)
 
 ---
 
