@@ -7,6 +7,7 @@ import { Modal, Button, Form, Alert } from 'react-bootstrap'
 import Swal from 'sweetalert2'
 import AdminLayout from '../../layouts/AdminLayout'
 import { getToken } from '../../services/auth.service'
+
 import {
   getUsers,
   getUserById,
@@ -18,6 +19,7 @@ import {
 // ─── Secciones del navbar ────────────────────────────────────────────────────
 const SECTIONS = [
   { key: 'usuarios',  icon: '👥', label: 'Gestión de Usuarios' },
+  { key: 'deportes',  icon: '🏅', label: 'Gestión de Deportes' },
   { key: 'resumen',   icon: '📊', label: 'Resumen' },
 ]
 
@@ -240,7 +242,10 @@ function AdminDashboard() {
 
   // ── Renderizar contenido según sección activa ────────────────────────────
   function renderContent() {
-    if (activeSection === 'resumen') {
+    if (activeSection === 'resumen') {  if (activeSection === 'deportes') {
+    return <AdminSportsManagement />
+  }
+
       return (
         <>
           <div className="bienvenida-box" style={{ borderColor: '#2E1A47' }}>
